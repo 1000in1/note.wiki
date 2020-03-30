@@ -13,7 +13,7 @@ mysql_config --cflags --libs
 ```
 简单代码
 ---
-```
+```C++
 #include <mysql.h>
 #include <iostream>
 #include "mysqlHelper.h"
