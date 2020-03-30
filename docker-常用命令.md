@@ -3,45 +3,52 @@ Welcome to the docker wiki!
 安装
 ---
 ```
-* sudo apt install docker.io
+sudo apt install docker.io
 ```
 
 搜索
 ---
 ```
-* docker search node
+docker search node
 ```
 
 拉取
 ---
 ```
-* sudo docker pull ubuntu
+sudo docker pull ubuntu
 ```
 
 查看镜像
 ---
 ```
-* sudo docker images
+sudo docker images
 ```
 
 提交镜像
 ---
 ```
-* sudo docker commit -m="up" 9c7564026a76 test
+sudo docker commit -m="up" 9c7564026a76 test
 ```
 
 
 运行镜像
 ---
 ```
-* sudo docker run -i -t -p 8000:80 -v /home/xxxx/share:/share test
+sudo docker run -i -t -p 8000:80 -v /home/xxxx/share:/share test
 ```
 
 删除镜像
 ---
 ```
-* sudo docker rmi test2
+sudo docker rmi test2
 ```
+
+查看容器
+---
+```
+sudo docker container list
+```
+
 
 常用工具
 ---
@@ -52,6 +59,7 @@ apt install iputils-ping     # ping
 
 sudo docker run -i -t -p 33060:3306 -v /home/xxxx/share:/share --name mysql -e MYSQL_ROOT_PASSWORD=123456 mysql
 ```
+
 
 
 1.可以启动多个MySQL服务，因为我们启动的是容器，容器可以有多个，只要容器名字映射段端口不一样就可以了，例如：
