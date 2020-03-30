@@ -3,3 +3,8 @@ Welcome to the note wiki!
 docker
 ---
 * [ docker常用命令](https://github.com/1000in1/note/wiki/docker-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
+
+
+其他未整理
+---
+https://github.com/1000in1/note/wiki/%E5%85%B6%E4%BB%96%EF%BC%88%E6%9C%AA%E6%95%B4%E7%90%86%EF%BC%89
