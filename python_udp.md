@@ -3,29 +3,33 @@ python
 udp server
 ---
 ```python
-# encoding: utf-8
+#!/usr/bin/env python
+# -*- coding:utf-8 -*-
+
 from socket import *
-import os,struct
-
-HOST='127.0.0.1'
-PORT=12345
-BUFSIZ=1024
-ADDR=(HOST, PORT)
-sock=socket(AF_INET, SOCK_STREAM)
-sock.bind(ADDR)
-sock.listen(5)
-while(True):
-    tcpClientSock, addr=sock.accept()
-    data=tcpClientSock.recv(4)
-    l, = struct.unpack("<i4", data)
-    print "%d"%l
-    data = tcpClientSock.recv(l)
-    print data
-
-tcpClientSock.close()
+import sys
+sys.path.append('../') # 添加自己指定的搜索路径
+import common.hexShow as hewShow
 
 
-sock.close()
+HOST = '239.255.76.67'
+PORT = 7667
+BUFSIZE = 1024
+hewShow.showHex3('recv',HOST,len(HOST))
+ADDR = (HOST, PORT)
+
+udpSerSock = socket(AF_INET, SOCK_DGRAM)
+udpSerSock.bind(ADDR)
+
+while True:
+    data, ADDR = udpSerSock.recvfrom(1024*1024*4)
+    if not data:
+        break
+    #print (len(data),type(data))
+    hewShow.showHex3('recv1',data,len(data))
+
+udpSerSock.close()
+
 ```
 
 udp client
