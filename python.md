@@ -6,3 +6,5 @@
 * [matplotlib](https://github.com/1000in1/note/wiki/python_matplotlib)
 * [pygame](https://github.com/1000in1/note/wiki/python_pygame)
 * [OS](https://github.com/1000in1/note/wiki/python_os)
+
+* [showHEX](https://github.com/1000in1/note/wiki/python_showhex)
