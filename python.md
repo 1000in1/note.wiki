@@ -1,5 +1,5 @@
 ---
-
+* [mysql](https://github.com/1000in1/note/wiki/python_mysql)
 * [opencv](https://github.com/1000in1/note/wiki/python_opencv)
 * [json](https://github.com/1000in1/note/wiki/python_json)
 * [udp sample:server client](https://github.com/1000in1/note/wiki/python_udp)
