@@ -18,7 +18,7 @@ def showElapsedTime(str):
 	print (str,t)
 
 def showHex3(lable,buf,length):
-
+    i=0
     count = int(length/16)
     last = length%16
 
