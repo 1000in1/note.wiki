@@ -1,12 +1,24 @@
-文件
+系统调用
 ---
 
->
+```python
+# -*- coding: utf-8 -*-
+import os
+import time
+
+while True:
+	r = os.system('ping www.baidu.com -c 1 -w 1')
+	if r!=0:
+		os.system('paplay 1.wav')
+	time.sleep(1)
+```
+
+文件
+---
 ```python
 # -*- coding: utf-8 -*-
 import math
 import os 
-
 
 def loadlane(filename):
         file = open(filename)
