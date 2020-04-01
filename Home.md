@@ -14,6 +14,9 @@ cmake
 ---
 * [cmake常用命令](https://github.com/1000in1/note/wiki/cmake)
 
+vscode
+---
+* [vscode模板](https://github.com/1000in1/note/wiki/vscode)
 
 docker
 ---
