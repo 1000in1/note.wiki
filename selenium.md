@@ -1,6 +1,6 @@
 Selenium
 ----
-*[更多产考](https://selenium-python.readthedocs.io/)
+* [更多产考](https://selenium-python.readthedocs.io/)
 
 安装 selenium
 ```shell
