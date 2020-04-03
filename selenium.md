@@ -38,12 +38,53 @@ chrome_options = webdriver.ChromeOptions()
 driverPath='./driver/chromedriver' 
 brower = webdriver.Chrome(executable_path=driverPath,chrome_options=chrome_options)
 brower.get('https://www.baidu.com')
+
+#判断某个元素是否被加到了dom树里，并不代表该元素一定可见，如果定位到就返回WebElement
+WebDriverWait(brower,10).until(EC.presence_of_element_located((By.ID,'kw')))
+
+
 input_txt = brower.find_element_by_id('kw')
-input_txt.send_keys("test")
-input_txt.send_keys(Keys.ENTER)
-print(input_txt)
+input_txt.click()
+input_txt.send_keys("yoyo")
+time.sleep(1)
+#input_txt.send_keys(Keys.ENTER)
+button = brower.find_element_by_id('su')
+button.click()
+
+print('input:',input_txt.get_attribute('value'))
+print('button:',button.get_attribute('value'))
+
+tt = brower.execute_script( 'return document.getElementById("kw").value;')
+print('tt:',tt)
+
+cookie = {'name' : '1000in1', 'value' : 'bar'}
+brower.add_cookie(cookie)
+cokies = brower.get_cookies()
+
+print(brower.current_url)
+
+WebDriverWait(brower,10).until(EC.presence_of_element_located((By.ID,'page')))
+
+brower.refresh()
+
+button = brower.find_element_by_link_text("YOYO_百度翻译")
+print('id:',button.id)
+print('href:',button.get_attribute('href'))
+print('text:',button.get_attribute('text'))
+
+tt = brower.execute_script( 'return document.getElementById("kw").value;')
+print('tt:',tt)
+
+brower.get(button.get_attribute('href'))
+
+#button.click()
+#print(brower.current_url)
+time.sleep(1)
+brower.back()
+
+#print(input_txt)
 #brower.execute_script('alert("To Bottom")')
-time.sleep(10)
+#time.sleep(10)
 brower.close()
 ```
 
