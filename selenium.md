@@ -1,5 +1,7 @@
 Selenium
 ----
+*[更多产考](https://selenium-python.readthedocs.io/)
+
 安装 selenium
 ```shell
 pip3 install selenium
@@ -42,4 +44,19 @@ print(input_txt)
 #brower.execute_script('alert("To Bottom")')
 time.sleep(10)
 brower.close()
+```
+
+webdriver 提供了一系列的对象定位方法
+---
+```python
+常用的有以下几种：
+id定位：find_element_by_id()
+name定位：find_element_by_name()
+class定位：find_element_by_class_name()
+link定位：find_element_by_link_text()
+partial link定位：find_element_by_partial_link_text()
+tag定位：find_element_by_tag_name()
+xpath定位：find_element_by_xpath()
+css定位：find_element_by_css_selector()
+
 ```
