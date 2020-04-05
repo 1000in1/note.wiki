@@ -1,7 +1,7 @@
 Selenium
 ----
 * [官网doc](https://www.selenium.dev/documentation/)
-* [更多产考](https://selenium-python.readthedocs.io/)
+* [更多参考](https://selenium-python.readthedocs.io/)
 
 安装 selenium
 ```shell
