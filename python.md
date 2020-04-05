@@ -1,4 +1,8 @@
 ---
+```bash
+python3 -m http.server 8000
+```
+
 * [mysql](https://github.com/1000in1/note/wiki/python_mysql)
 * [opencv](https://github.com/1000in1/note/wiki/python_opencv)
 * [json](https://github.com/1000in1/note/wiki/python_json)
