@@ -15,7 +15,7 @@ markdown常用命令
 电脑  | $1600| 贵
 手机  | ~~$12~~|便宜
 
-简单代码
+简单代码 C++ python bash java etc.
 ---
 ````C++
 int test(int a)
