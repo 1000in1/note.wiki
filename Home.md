@@ -27,6 +27,10 @@ openGL
 ---
 * [openGL](https://github.com/1000in1/note/wiki/opengl)
 
+QGIS
+---
+* [QGIS](https://github.com/1000in1/note/wiki/qgis)
+
 MySQL
 ----
 * [mysql常用命令](https://github.com/1000in1/note/wiki/mysql%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
