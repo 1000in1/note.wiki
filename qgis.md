@@ -1,11 +1,17 @@
 XYZ Tiles
 ---
 02
+
 http://www.google.cn/maps/vt?lyrs=s@820&gl=cn&x={x}&y={y}&z={z}
+
 http://mt2.google.cn/vt/lyrs=m&scale=2&hl=zh-CN&gl=cn&x={x}&y={y}&z={z}
+
 https://webst01.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}
+
 84
+
 https://tile.openstreetmap.org/{z}/{x}/{y}.png
+
 
 测试代码
 ---
