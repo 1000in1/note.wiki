@@ -40,6 +40,12 @@ file_dir = './bin/lane/'
 files = os.listdir(file_dir)
 files.sort()
 
+for file in files:
+
+    if file.endswith('.mif'):
+        
+        filename = file[0:-4]
+        print(filename)
 
 headstring = '<?xml version="1.0" encoding="utf-8"?>\n\
 <kml xmlns="http://earth.google.com/kml/2.1">\n\
