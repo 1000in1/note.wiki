@@ -14,7 +14,7 @@ https://webst01.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}
 84
 
 http://www.google.cn/maps/vt?lyrs=s@820&x={x}&y={y}&z={z}
-`1
+
 https://tile.openstreetmap.org/{z}/{x}/{y}.png
 
 
