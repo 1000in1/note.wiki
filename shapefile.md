@@ -6,8 +6,6 @@ import json
 
 db = DBHelper.DBHelper()
 
-
-
 def test():
 
     
@@ -46,14 +44,6 @@ def test():
     cur.close()
     db.conn.commit()
 
-
-
-    
-  
-
-    
-
-
     L.close()
 
 
@@ -82,9 +72,6 @@ def test2():
     cur.close()
     db.conn.commit()
     L.close()
-
-
-
 
 
 test2()
