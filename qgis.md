@@ -131,4 +131,101 @@ for feature in features:
     print(attrs)
 ```
 
+测试代码3
+---
+```python
+def modify(feature):
+    #feature.setGeometry( QgsLineString( [ QgsPoint( 210, 41 ), QgsPoint( 301, 55 ) ] ) )
+    print("Feature ID: ", feature.id())
+    print(feature.attribute('ID'),feature.attribute('length'))
+    geom = feature.geometry()
+    #print('l1')
+    line = geom.asMultiPolyline()
+    #print('l2')
+    print(line)
+    for point in line[0]:
+        print(point.x(),point.y())
+    
+    line[0].pop(2)
+    print(line)
+    geom2 = QgsGeometry.fromPolylineXY(line[0])
+    
+    feature.setGeometry(geom2)
+    
+    feature.setValid(True)
+    
+    print("Feature ID: ", feature.id())
+    print(feature.geometry())
+    
+def showPolyline(line):
+    for point in line:
+        print(point.x(),point.y())
+        
 
+def showMultiPolyline(lines):
+    print('showMultiPolyline[%d]',len(lines))
+    i = 0
+    for line in lines:
+        print('lines[%d]:'%i)
+        i=i+1
+        l = 0
+        for point in line:
+            print(point.x(),point.y())
+            l=l+1
+            if l >=20:
+                print('.....[%d]'%(len(line)-l))
+                break
+
+    
+def showLine(feature):
+    print("Feature ID: ", feature.id())
+    geom = feature.geometry()
+    
+    print('geom.type:',geom.type())
+    geomSingleType = QgsWkbTypes.isSingleType(geom.wkbType())
+    print('here1')
+    if geom.type() == QgsWkbTypes.PointGeometry:
+        # the geometry type can be of single or multi type
+        if geomSingleType:
+            x = geom.asPoint()
+            print("Point: ", x)
+        else:
+            x = geom.asMultiPoint()
+            print("MultiPoint: ", x)
+    elif geom.type() == QgsWkbTypes.LineGeometry:
+        if geomSingleType:
+            print('here2')
+            line = geom.asPolyline()
+            showPolyline(line)
+                
+            modify(feature)
+        else:
+            print('here')
+            lines = geom.asMultiPolyline()
+            showMultiPolyline(lines)
+            #modify(feature)
+            
+                    
+    elif geom.type() == QgsWkbTypes.PolygonGeometry:
+        if geomSingleType:
+            x = geom.asPolygon()
+            print("Polygon: ", x, "Area: ", geom.area())
+        else:
+            x = geom.asMultiPolygon()
+            print("MultiPolygon: ", x, "Area: ", geom.area())
+    else:
+        print("Unknown or invalid geometry")
+    
+    
+
+
+#layer.dataProvider().deleteFeatures([142])
+layer = iface.activeLayer()
+selection = layer.selectedFeatures()
+print(len(selection))
+for feature in selection:
+    showLine(feature)
+
+layer.updateExtents()
+    
+```
