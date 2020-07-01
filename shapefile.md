@@ -30,6 +30,7 @@ def test():
                 lines.append([float(p[0]),float(p[1])])
 
             L.line([lines])
+            #L.lineZ([lines])#[x,y,z,m]
             L.record(d[0],0)
 
         if data2['t']=='Line':
