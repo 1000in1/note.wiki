@@ -10,6 +10,8 @@
 ---
 - [ ] mysql_config --cflags --libs
 
+SELECT * FROM yizhuang.HAD_20170920_OBJECT_GEO_LINE where ObjectID=%s order by SeqNum+0 asc;
+
 简单代码
 ---
 ```C++
