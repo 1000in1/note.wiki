@@ -11,7 +11,10 @@ python3 -m http.server 8000
 * [pygame](https://github.com/1000in1/note/wiki/python_pygame)
 * [OS](https://github.com/1000in1/note/wiki/python_os)
 * [pyproj](https://github.com/1000in1/note/wiki/python_pyproj)
+* [QT](https://github.com/1000in1/note/wiki/python_qt)
 
 * [showHEX](https://github.com/1000in1/note/wiki/python_showhex)
 
 * [map](https://github.com/1000in1/note/wiki/python_map)
+
+
