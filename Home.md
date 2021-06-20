@@ -1,6 +1,8 @@
 Welcome to the note wiki!
 
-
+book
+---
+https://github.com/justjavac/free-programming-books-zh_CN
 
 markdown
 ---
