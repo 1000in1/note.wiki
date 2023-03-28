@@ -57,7 +57,8 @@ udpCliSock.close()
 
 udpSend.py
 
-```
+```python
+
 from socket import *
 import struct
 
@@ -93,7 +94,8 @@ udpCliSock.close()
 
 ---
 udpRecv.py
-```
+
+```python
 #!/usr/bin/env python
 # -*- coding:utf-8 -*-
 import struct
